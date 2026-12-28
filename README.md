@@ -1,0 +1,3 @@
+### Program Explanation
+
+This Python program checks KL-3 export files for invalid records. To run the program, open the terminal inside the `exports` folder and execute `python check_broken.py`. It scans all 32 `.kl3` files and checks each record for exactly 9 fields, a valid checksum, and a quantity between 0.50 and 120.00. Valid records are saved in `good_lines.csv`. Invalid records are saved in `broken_lines.csv`, along with the source filename, line number, and reason for rejection. In this run, the program identified 1,778 good records and 21 broken records. These results are based on the three validation rules implemented in the program.
